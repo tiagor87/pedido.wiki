@@ -41,8 +41,8 @@ Você é proprietário de uma pequena software house, e recebe um cliente em seu
 ### Problemas aleatórios relatados pelo cliente
 
 1. Segundo ele, como todo controle é feito manualmente, ele acaba seguindo esse protocolo para clientes antigos, tornando o atendimento muito robótico;
-2. Além disso, muitas vezes ele recebia ligações de clientes solicitando o mesmo produto, porém ele não tinha mais quantidade para atendê-los, e por conta de todo o protocolo, era muito frustrante para o consumidor, responder a tantas perguntas e no final não receber seu produto;
-3. Também já recebeu muitas reclamações de consumidores não conseguirem contato e precisarem insistir ao telefone para serem atendidos;
+2. Além disso, muitas vezes ele recebia ligações de clientes solicitando o mesmo produto, porém ele não tinha mais quantidade para atendê-los, e por conta de todo o protocolo, era muito frustrante para o consumidor responder a tantas perguntas e no final não receber seu produto;
+3. Também já recebeu muitas reclamações de consumidores que não conseguiram contato e precisarem insistir ao telefone para serem atendidos;
 4. Um outro problema, é que em algumas ocasiões sua esposa realizava o processo de venda paralelo a ele e de um mesmo produto, e acabavam por terem de entrar em contato com um dos consumidores informando que não teriam como atendê-lo mais, pois o produto já havia sido vendido;
 5. Um outro item que também reclamou eram de algumas vendas perdidas por conta de anotarem os dados de contato incorretamente;
 6. Também foi reclamado sobre a precificação dos produtos, que ele era obrigado a refazer sempre, e as vezes consultar isso durante a ligação era muito complicado, fazendo que por muitas vezes, vendesse um item por um valor incorreto;
@@ -53,5 +53,5 @@ Você é proprietário de uma pequena software house, e recebe um cliente em seu
 2. Uma busca de produtos, de forma que ele consiga achar o mesmo apenas pelo nome;
    1. É desejável que seja exibido a quantidade de itens disponíveis;
    2. E essencial que o preço seja exibido.
-3. Alguma forma de controlar os pedidos de cada consumidor, a forma de pagamento, data, itens, valor cobrado por cada item e no total;
+3. Alguma forma de controlar os pedidos de cada consumidor, a forma de pagamento, data, itens, valor cobrado por cada item e o total;
 4. Segundo ele, seria interessante se ele conseguisse manter um fluxo de caixa, hoje ele não tem certeza se tem lucro ou prejuízo com a loja, levantar esses dados a partir dos cadernos é muito difícil e por vezes é preciso ser refeito por algum erro.
