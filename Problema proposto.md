@@ -1,5 +1,3 @@
-# Problema proposto
-
 Você é proprietário de uma pequena software house, e recebe um cliente em seu escritório, seu nome é João. João possui algumas dificuldades em gerenciar sua loja "online". Ele busca a sua empresa como meio para resolver todos os problemas. 
 
 ## O&M atual
