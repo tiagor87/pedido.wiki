@@ -1,3 +1,3 @@
 # Sumário
 
-* [Problema proposto]("/Problema%20proposto")
+* [Problema proposto]("/problema-proposto")
